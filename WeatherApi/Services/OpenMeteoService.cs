@@ -80,10 +80,10 @@ public class OpenMeteoService : IOpenMeteoService
             Latitude = raw.Latitude,
             Longitude = raw.Longitude,
             Time = raw.Current.Time,
-            Temperature = raw.Current.Temperature_2m,
-            WindSpeed = raw.Current.Wind_Speed_10m,
-            WindDirection = raw.Current.Wind_Direction_10m,
-            WeatherCode = raw.Current.Weather_Code,
+            Temperature = raw.Current.Temperature2m,
+            WindSpeed = raw.Current.WindSpeed10m,
+            WindDirection = raw.Current.WindDirection10m,
+            WeatherCode = raw.Current.WeatherCode,
             Source = "Open-Meteo"
         };
     }
