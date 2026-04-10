@@ -1,0 +1,7 @@
+@WeatherApi_HostAddress = http://localhost:8080
+
+# Get current weather for Gilbert, AZ (near a public park)
+GET {{WeatherApi_HostAddress}}/weather/current?latitude=33.3528&longitude=-111.7890
+Accept: application/json
+
+###

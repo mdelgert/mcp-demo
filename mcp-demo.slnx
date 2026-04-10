@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WeatherApi/WeatherApi.csproj" />
+  <Project Path="WeatherMcpServer/WeatherMcpServer.csproj" />
+</Solution>
