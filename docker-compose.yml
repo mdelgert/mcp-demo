@@ -1,0 +1,12 @@
+services:
+  weather-api:
+    build:
+      context: .
+      dockerfile: WeatherApi/Dockerfile
+    image: weather-api:latest
+    container_name: weather-api
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - OpenMeteo__BaseUrl=https://api.open-meteo.com/
